@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactMangementAPI", "ContactMangementAPI\ContactMangementAPI.csproj", "{DBE4483C-93F1-4AAF-8F7C-84733DDCF6B9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DBE4483C-93F1-4AAF-8F7C-84733DDCF6B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBE4483C-93F1-4AAF-8F7C-84733DDCF6B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBE4483C-93F1-4AAF-8F7C-84733DDCF6B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBE4483C-93F1-4AAF-8F7C-84733DDCF6B9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1A87E687-29B4-49BD-AAAF-447C5FB64F30}
+	EndGlobalSection
+EndGlobal

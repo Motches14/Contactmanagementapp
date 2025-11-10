@@ -1,0 +1,15 @@
+# Ignore Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.dbmdl
+*.cache
+*.log
+
+# Ignore build outputs
+bin/
+obj/
+
+# Ignore published files
+wwwroot/
+publish/

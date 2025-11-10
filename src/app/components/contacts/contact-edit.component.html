@@ -1,0 +1,90 @@
+<div class="modal-header">
+  <h5 class="modal-title">Edit Contact</h5>
+  <button type="button" class="btn-close" (click)="cancel()"></button>
+</div>
+
+<div class="modal-body">
+  <form [formGroup]="form" (ngSubmit)="update()">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label class="form-label">First Name</label>
+        <input type="text" class="form-control" formControlName="firstName" required>
+        <div *ngIf="form.get('firstName')?.touched && form.get('firstName')?.hasError('required')" class="text-danger small">
+          First name is required
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Last Name</label>
+        <input type="text" class="form-control" formControlName="lastName" required>
+        <div *ngIf="form.get('lastName')?.touched && form.get('lastName')?.hasError('required')" class="text-danger small">
+          Last name is required
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" formControlName="email" required>
+        <div *ngIf="form.get('email')?.touched && form.get('email')?.hasError('required')" class="text-danger small">
+          Email is required
+        </div>
+        <div *ngIf="form.get('email')?.hasError('email')" class="text-danger small">
+          Please enter a valid email address
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Phone Number</label>
+        <input type="text" class="form-control" formControlName="phoneNumber" required>
+        <div *ngIf="form.get('phoneNumber')?.touched && form.get('phoneNumber')?.hasError('required')" class="text-danger small">
+          Phone number is required
+        </div>
+      </div>
+
+      <div class="col-12">
+        <label class="form-label">Address</label>
+        <input type="text" class="form-control" formControlName="address" required>
+        <div *ngIf="form.get('address')?.touched && form.get('address')?.hasError('required')" class="text-danger small">
+          Address is required
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label">City</label>
+        <input type="text" class="form-control" formControlName="city" required>
+        <div *ngIf="form.get('city')?.touched && form.get('city')?.hasError('required')" class="text-danger small">
+          City is required
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label">State</label>
+        <input type="text" class="form-control" formControlName="state" required>
+        <div *ngIf="form.get('state')?.touched && form.get('state')?.hasError('required')" class="text-danger small">
+          State is required
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label">Country</label>
+        <input type="text" class="form-control" formControlName="country" required>
+        <div *ngIf="form.get('country')?.touched && form.get('country')?.hasError('required')" class="text-danger small">
+          Country is required
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label">Postal Code</label>
+        <input type="text" class="form-control" formControlName="postalCode" required>
+        <div *ngIf="form.get('postalCode')?.touched && form.get('postalCode')?.hasError('required')" class="text-danger small">
+          Postal code is required
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-footer mt-4">
+      <button type="button" class="btn btn-secondary" (click)="cancel()">Cancel</button> &nbsp;
+      <button type="submit" class="btn btn-primary" [disabled]="form.invalid">Save</button>
+    </div>
+  </form>
+</div>

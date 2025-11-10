@@ -1,0 +1,14 @@
+<div class="modal-header bg-danger text-white">
+  <h5 class="modal-title">Confirm Delete</h5>
+  <button type="button" class="btn-close btn-close-white" aria-label="Close" (click)="modal.dismiss()"></button>
+</div>
+
+<div class="modal-body text-center">
+  <p>Are you sure you want to delete <strong>{{ contact.firstName }} {{ contact.lastName }}</strong>?</p>
+  <p class="text-muted small">This action cannot be undone.</p>
+</div>
+
+<div class="modal-footer justify-content-center">
+  <button type="button" class="btn btn-secondary" (click)="modal.dismiss()">Cancel</button>
+  <button type="button" class="btn btn-danger" (click)="confirm()">Delete</button>
+</div>
